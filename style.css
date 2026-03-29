@@ -1,0 +1,35 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+    width: 100%;
+}
+
+main{
+    background-color: #27187D;
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    top:60%
+}
+h1{
+    padding:10px 40px;
+    border-radius: 20px;
+    text-decoration: none;
+    border:none;
+    font-size:30px;
+    font-weight: 300;
+    position: absolute;
+    top:60%;
+    transition: all ease 0.4s;
+    background-color: #F7F7FF;
+}
+button:active{
+    scale:0.85;
+}
